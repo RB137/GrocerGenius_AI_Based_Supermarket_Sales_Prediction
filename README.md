@@ -1,5 +1,11 @@
 # GrocerGenius: AI-Based Supermarket Sales Prediction
 
+https://grocergeniusaibasedsupermarketsalesprediction.streamlit.app/
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python Version](https://img.shields.io/badge/python-3.x-blue.svg)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Built%20with-Streamlit-brightgreen)](https://streamlit.io/)
+
 ## Objective
 Develop an AI model to predict supermarket sales based on historical transaction data, paired with an intuitive user interface for easy interaction.
 
